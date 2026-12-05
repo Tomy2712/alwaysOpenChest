@@ -1,24 +1,37 @@
 # Always Open Chest
 
-## Description
+Open chests even when a block or a sitting cat is in the way. Always Open Chest is a small quality-of-life mod that makes storage easier to access without changing how chests normally work.
 
-Always Open Chest is a utility mod for Minecraft that improves gameplay by allowing players to open chests even when their access is blocked by a solid block or a sitting cat. The mod removes the usual restrictions on chest accessibility, making inventory management smoother and more convenient, especially in compact or heavily decorated bases.
+**Minecraft 1.20.1 · Fabric · Forge**
 
-## Key Features
+[Visit Always Open Chest on CurseForge](https://www.curseforge.com/minecraft/mc-mods/always-open-chest)
 
-*   **Open chests without obstruction:** Access chests even if a block or a sitting cat is on top.
-*   **Smooth interaction:** Preserves all original chest functionality.
-*   **Non-intrusive:** Does not alter normal chest behavior when not blocked.
-*   **Client & server compatible:** Works both in singleplayer and multiplayer environments.
-*   **Shulker Box support:** Open Shulker Boxes even when blocked.
-*   **Mods compatibility:**
-    *   **Iron Chest compatibility:** Improve accessibility for Iron Chests from the mod of ProgWML6.
-    *   **Iron Shulker Boxes support:** Add the compatibility for Iron Shulker Boxes from the mod of ProgWML6.
-    *   **EnderChests compatibility:** Ensure seamless opening and interaction with Ender Chests from the mod of shetiphian.
+## Features
 
-## Benefits
-*   Eliminates frustration caused by decorative blocks or cats sitting on chests.
-*   Simplifies storage organization in compact or stacked chest setups.
+- Open chests when a solid block is directly above them.
+- Open chests even when a cat is sitting on top.
+- Open shulker boxes despite overhead obstructions.
+- Keep normal chest behavior when there is no obstruction.
+- Play in single-player or multiplayer.
 
-## Planned Features
-*   **Custom requests:** Additional features can be added upon request.
+## Mod compatibility
+
+The Forge version also includes compatibility for:
+
+- Iron Chests
+- Iron Shulker Boxes
+- EnderChests
+
+These companion mods are optional.
+
+## Installation
+
+1. Install Minecraft 1.20.1 with Fabric or Forge.
+2. Download the matching Fabric or Forge file from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/always-open-chest).
+3. Install it with the CurseForge app, or place the downloaded `.jar` in your Minecraft `mods` folder.
+
+Make sure the mod file matches your Minecraft version and mod loader.
+
+## License
+
+This project is distributed under the MIT License. See [LICENSE](LICENSE).
