@@ -6,12 +6,13 @@ import net.minecraft.world.level.block.ChestBlock;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Overwrite;
 
-
 @Mixin(ChestBlock.class)
 public class ChestBlockMixin {
 
     /**
      * @author Tomy2712
+     * @param levelAccessor the world accessor
+     * @param blockPos the chest position
      * @return Always false to prevent the chest from being blocked by any block
      */
     @Overwrite
@@ -19,4 +20,3 @@ public class ChestBlockMixin {
         return false;
     }
 }
-

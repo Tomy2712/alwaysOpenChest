@@ -1,0 +1,69 @@
+plugins {
+    id 'multiloader-loader'
+    id 'net.neoforged.moddev'
+}
+
+repositories {
+    maven {
+        url "https://cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
+    }
+}
+
+neoForge {
+    version = neoforge_version
+
+    validateAccessTransformers = true
+
+    def at = project(':common').file('src/main/resources/META-INF/accesstransformer.cfg')
+    if (at.exists()) {
+        accessTransformers = ["src/main/resources/META-INF/accesstransformer.cfg"]
+    }
+    parchment {
+        minecraftVersion = parchment_minecraft
+        mappingsVersion = parchment_version
+    }
+    runs {
+        client {
+            client()
+        }
+        data {
+            data()
+            programArguments.addAll '--mod', project.mod_id, '--all', '--output', file('src/generated/resources/').getAbsolutePath(), '--existing', file('src/main/resources/').getAbsolutePath()
+        }
+        server {
+            server()
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+sourceSets.main.resources.srcDir 'src/generated/resources'
+
+dependencies {
+    compileOnly(project(":common")) {
+        capabilities {
+            requireCapability "$group:$mod_id"
+        }
+    }
+
+    // Compilation + chargement en dev uniquement (runClient)
+    compileOnly "curse.maven:iron-chests-228756:${ironchests_versioncode}"
+    runtimeOnly "curse.maven:iron-chests-228756:${ironchests_versioncode}"
+
+    compileOnly "curse.maven:iron-shulker-boxes-314911:${ironshulkerbox_versioncode}"
+    runtimeOnly "curse.maven:iron-shulker-boxes-314911:${ironshulkerbox_versioncode}"
+
+    compileOnly "curse.maven:shetiphiancore-71738:${shetiphiancore_versioncode}"
+    runtimeOnly "curse.maven:shetiphiancore-71738:${shetiphiancore_versioncode}"
+
+    compileOnly "curse.maven:enderchests-363535:${enderchests_versioncode}"
+    runtimeOnly "curse.maven:enderchests-363535:${enderchests_versioncode}"
+}

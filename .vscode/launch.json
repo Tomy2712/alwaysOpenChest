@@ -4,72 +4,63 @@
     {
       "type": "java",
       "request": "launch",
-      "name": "forge - Client",
+      "name": "neoforge - Client",
       "presentation": {
-        "group": "Mod Development - forge",
+        "group": "Mod Development - neoforge",
         "order": 0
       },
-      "projectName": "forge",
+      "projectName": "neoforge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\dev\\minecraft\\alwaysOpenChest\\forge\\build\\moddev\\clientRunProgramArgs.txt"
+        "@C:\\dev\\minecraft\\alwaysOpenChest\\neoforge\\build\\moddev\\clientRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\dev\\minecraft\\alwaysOpenChest\\forge\\build\\moddev\\clientRunVmArgs.txt",
-        "-Dfml.modFolders\u003dalwaysopenchest%%C:\\dev\\minecraft\\alwaysOpenChest\\forge\\bin\\main"
+        "@C:\\dev\\minecraft\\alwaysOpenChest\\neoforge\\build\\moddev\\clientRunVmArgs.txt",
+        "-Dfml.modFolders\u003dalwaysopenchest%%C:\\dev\\minecraft\\alwaysOpenChest\\neoforge\\bin\\main"
       ],
-      "cwd": "${workspaceFolder}\\forge\\run",
-      "env": {
-        "MOD_CLASSES": "alwaysopenchest%%C:\\dev\\minecraft\\alwaysOpenChest\\forge\\bin\\main"
-      },
+      "cwd": "${workspaceFolder}\\neoforge\\run",
       "console": "internalConsole",
       "shortenCommandLine": "none"
     },
     {
       "type": "java",
       "request": "launch",
-      "name": "forge - Data",
+      "name": "neoforge - Data",
       "presentation": {
-        "group": "Mod Development - forge",
+        "group": "Mod Development - neoforge",
         "order": 1
       },
-      "projectName": "forge",
+      "projectName": "neoforge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\dev\\minecraft\\alwaysOpenChest\\forge\\build\\moddev\\dataRunProgramArgs.txt"
+        "@C:\\dev\\minecraft\\alwaysOpenChest\\neoforge\\build\\moddev\\dataRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\dev\\minecraft\\alwaysOpenChest\\forge\\build\\moddev\\dataRunVmArgs.txt",
-        "-Dfml.modFolders\u003dalwaysopenchest%%C:\\dev\\minecraft\\alwaysOpenChest\\forge\\bin\\main"
+        "@C:\\dev\\minecraft\\alwaysOpenChest\\neoforge\\build\\moddev\\dataRunVmArgs.txt",
+        "-Dfml.modFolders\u003dalwaysopenchest%%C:\\dev\\minecraft\\alwaysOpenChest\\neoforge\\bin\\main"
       ],
-      "cwd": "${workspaceFolder}\\forge\\run",
-      "env": {
-        "MOD_CLASSES": "alwaysopenchest%%C:\\dev\\minecraft\\alwaysOpenChest\\forge\\bin\\main"
-      },
+      "cwd": "${workspaceFolder}\\neoforge\\run",
       "console": "internalConsole",
       "shortenCommandLine": "none"
     },
     {
       "type": "java",
       "request": "launch",
-      "name": "forge - Server",
+      "name": "neoforge - Server",
       "presentation": {
-        "group": "Mod Development - forge",
+        "group": "Mod Development - neoforge",
         "order": 2
       },
-      "projectName": "forge",
+      "projectName": "neoforge",
       "mainClass": "net.neoforged.devlaunch.Main",
       "args": [
-        "@C:\\dev\\minecraft\\alwaysOpenChest\\forge\\build\\moddev\\serverRunProgramArgs.txt"
+        "@C:\\dev\\minecraft\\alwaysOpenChest\\neoforge\\build\\moddev\\serverRunProgramArgs.txt"
       ],
       "vmArgs": [
-        "@C:\\dev\\minecraft\\alwaysOpenChest\\forge\\build\\moddev\\serverRunVmArgs.txt",
-        "-Dfml.modFolders\u003dalwaysopenchest%%C:\\dev\\minecraft\\alwaysOpenChest\\forge\\bin\\main"
+        "@C:\\dev\\minecraft\\alwaysOpenChest\\neoforge\\build\\moddev\\serverRunVmArgs.txt",
+        "-Dfml.modFolders\u003dalwaysopenchest%%C:\\dev\\minecraft\\alwaysOpenChest\\neoforge\\bin\\main"
       ],
-      "cwd": "${workspaceFolder}\\forge\\run",
-      "env": {
-        "MOD_CLASSES": "alwaysopenchest%%C:\\dev\\minecraft\\alwaysOpenChest\\forge\\bin\\main"
-      },
+      "cwd": "${workspaceFolder}\\neoforge\\run",
       "console": "internalConsole",
       "shortenCommandLine": "none"
     }

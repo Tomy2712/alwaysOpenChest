@@ -7,8 +7,12 @@
     "authors": [
         "${mod_author}"
     ],
+    "contact": {
+        "homepage": "https://github.com/Tomy2712/alwaysOpenChest",
+        "sources": "https://github.com/Tomy2712/alwaysOpenChest"
+    },
     "license": "${license}",
-    "icon": "logo.png",
+    "icon": "${mod_id}.png",
     "environment": "*",
     "entrypoints": {
         "main": [
@@ -16,11 +20,12 @@
         ]
     },
     "mixins": [
-        "alwaysopenchest.mixins.json"
+        "${mod_id}.mixins.json"
     ],
     "depends": {
         "fabricloader": ">=${fabric_loader_version}",
-        "minecraft": "~${minecraft_version}",
-        "java": ">=${java_version}"
+        "fabric-api": "*",
+        "minecraft": "~1.21.1",
+        "java": ">=21"
     }
 }

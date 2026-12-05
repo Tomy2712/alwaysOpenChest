@@ -13,6 +13,10 @@ public class ShulkerBoxBlockMixin {
 
     /**
      * @author Tomy2712
+     * @param pState the block state
+     * @param pLevel the level
+     * @param pPos the block position
+     * @param pBlockEntity the shulker box block entity
      * @return Always true to allow opening the shulker box regardless of surrounding blocks
      */
     @Overwrite

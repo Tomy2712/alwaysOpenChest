@@ -2,7 +2,7 @@
 
 Open chests even when a block or a sitting cat is in the way. Always Open Chest is a small quality-of-life mod that makes storage easier to access without changing how chests normally work.
 
-**Minecraft 1.20.1 · Fabric · Forge**
+**Minecraft 1.21.1 · Fabric · NeoForge**
 
 [Visit Always Open Chest on CurseForge](https://www.curseforge.com/minecraft/mc-mods/always-open-chest)
 
@@ -16,7 +16,7 @@ Open chests even when a block or a sitting cat is in the way. Always Open Chest 
 
 ## Mod compatibility
 
-The Forge version also includes compatibility for:
+The NeoForge version also includes compatibility for:
 
 - Iron Chests
 - Iron Shulker Boxes
@@ -26,8 +26,8 @@ These companion mods are optional.
 
 ## Installation
 
-1. Install Minecraft 1.20.1 with Fabric or Forge.
-2. Download the matching Fabric or Forge file from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/always-open-chest).
+1. Install Minecraft 1.21.1 with Fabric or NeoForge.
+2. Download the matching Fabric or NeoForge file from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/always-open-chest).
 3. Install it with the CurseForge app, or place the downloaded `.jar` in your Minecraft `mods` folder.
 
 Make sure the mod file matches your Minecraft version and mod loader.
