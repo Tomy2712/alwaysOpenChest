@@ -70,6 +70,7 @@ dependencies {
 
     modCompileOnly "curse.maven:enderchests-363535:${enderchests_versioncode}"
     modRuntimeOnly "curse.maven:enderchests-363535:${enderchests_versioncode}"
+
 }
 
 jar {
