@@ -28,7 +28,6 @@ public class EnderChestBlockMixin {
     private static Component CONTAINER_TITLE;
     /**
      * @author Tomy2712
-     * @reason Always open ender chest
      * @return Always false to prevent the ender chest from being blocked by any block
      */
     @Overwrite

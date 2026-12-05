@@ -1,21 +1,21 @@
-package fr.tomy2712.alwaysopenchest.mixins;
+package fr.tomy2712.alwaysopenchest.mixins.comp;
 
 import net.minecraft.core.BlockPos;
+
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.level.block.ChestBlock;
 import org.spongepowered.asm.mixin.Mixin;
+import com.progwml6.ironchest.common.block.regular.AbstractIronChestBlock;
 import org.spongepowered.asm.mixin.Overwrite;
 
 
-@Mixin(ChestBlock.class)
-public class ChestBlockMixin {
+@Mixin(AbstractIronChestBlock.class)
+public abstract class AbstractIronChestBlockMixin {
 
     /**
      * @author Tomy2712
-     * @reason Always open chest
-     * @return Always false to prevent the chest from being blocked by any block
+     * @return Always false to prevent blocking the chest
      */
-    @Overwrite
+    @Overwrite(remap = false)
     public static boolean isChestBlockedAt(LevelAccessor levelAccessor, BlockPos blockPos) {
         return false;
     }

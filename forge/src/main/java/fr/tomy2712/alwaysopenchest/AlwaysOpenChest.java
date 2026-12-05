@@ -22,6 +22,7 @@ public class AlwaysOpenChest
     // Directly reference a slf4j logger
     private static final Logger LOGGER = LogUtils.getLogger();
 
+    public AlwaysOpenChest() {}
     public AlwaysOpenChest(FMLJavaModLoadingContext context) {
         IEventBus modEventBus = context.getModEventBus();
 

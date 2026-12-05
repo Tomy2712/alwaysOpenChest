@@ -13,7 +13,6 @@ public class AbstractIronShulkerBoxBlockMixin {
 
     /**
      * @author Tomy2712
-     * @reason Always open shulker box
      * @return Always true to allow opening the shulker box regardless of surrounding blocks
      */
     @Overwrite(remap = false)

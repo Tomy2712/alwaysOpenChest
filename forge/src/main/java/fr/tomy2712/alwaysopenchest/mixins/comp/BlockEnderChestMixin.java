@@ -26,7 +26,7 @@ import shetiphian.enderchests.common.misc.ChestInfoHelper;
 import shetiphian.enderchests.common.tileentity.TileEntityEnderChest;
 import static shetiphian.enderchests.common.block.BlockEnderChest.getFacing;
 
-@Mixin(BlockEnderChest.class)
+@Mixin(value = BlockEnderChest.class, remap = false)
 public abstract class BlockEnderChestMixin {
 
     @Shadow @Final
@@ -43,7 +43,6 @@ public abstract class BlockEnderChestMixin {
 
     /**
      * @author Tomy2712
-     * @reason Always open ender chest
      */
     @Overwrite(remap = false)
     public InteractionResult onBlockActivated(BlockState state, Level world, BlockPos pos, Player player, ItemStack heldItem) {
