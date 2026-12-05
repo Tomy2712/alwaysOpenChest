@@ -3,7 +3,7 @@
   "minVersion": "0.8",
   "package": "fr.tomy2712.alwaysopenchest.mixins",
   "refmap": "${mod_id}.refmap.json",
-  "compatibilityLevel": "JAVA_21",
+  "compatibilityLevel": "JAVA_25",
   "mixins": [
     "ChestBlockMixin",
     "EnderChestBlockMixin",
